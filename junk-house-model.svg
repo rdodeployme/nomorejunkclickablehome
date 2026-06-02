@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Isometric house floorplan junk estimator background</title>
+  <desc id="desc">A dark premium isometric property floorplan render with rooms and simplified furniture markers.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151515"/>
+      <stop offset="1" stop-color="#050505"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#252525"/>
+      <stop offset="1" stop-color="#101010"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="30" stdDeviation="24" flood-color="#000000" flood-opacity="0.55"/>
+    </filter>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse">
+      <path d="M54 0H0V54" fill="none" stroke="#ffffff" stroke-opacity="0.055" stroke-width="2"/>
+    </pattern>
+  </defs>
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <path d="M95 690 740 155 1510 335 875 900Z" fill="#070707" opacity="0.78"/>
+  <g filter="url(#shadow)">
+    <path d="M140 650 742 178 1452 344 858 850Z" fill="url(#floor)" stroke="#e8e8e8" stroke-opacity="0.55" stroke-width="5"/>
+    <path d="M140 650 742 178 1452 344 858 850Z" fill="url(#grid)"/>
+  </g>
+  <g fill="none" stroke="#f4f4f4" stroke-opacity="0.36" stroke-width="5">
+    <path d="M334 499 756 238 1026 301 596 598Z"/>
+    <path d="M756 238 1195 341 799 672 596 598"/>
+    <path d="M596 598 799 672 618 813 408 737Z"/>
+    <path d="M799 672 1195 341 1390 387 973 745Z"/>
+    <path d="M973 745 799 672 618 813 858 850Z"/>
+    <path d="M334 499 140 650 408 737 596 598"/>
+    <path d="M1026 301 1195 341"/>
+    <path d="M756 238 742 178"/>
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-weight="800" font-size="24" fill="#ffffff" fill-opacity="0.82" letter-spacing="3">
+    <text x="520" y="344" transform="rotate(-24 520 344)">KITCHEN</text>
+    <text x="845" y="377" transform="rotate(13 845 377)">LIVING</text>
+    <text x="442" y="705" transform="rotate(19 442 705)">GARAGE</text>
+    <text x="1028" y="620" transform="rotate(-23 1028 620)">BEDROOM</text>
+    <text x="702" y="760" transform="rotate(-24 702 760)">LAUNDRY</text>
+    <text x="1180" y="435" transform="rotate(13 1180 435)">DINING</text>
+  </g>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.72" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- kitchen -->
+    <rect x="386" y="452" width="86" height="105" rx="6" transform="rotate(-23 429 505)"/>
+    <rect x="524" y="384" width="74" height="70" rx="6" transform="rotate(-23 561 419)"/>
+    <rect x="605" y="445" width="125" height="72" rx="8" transform="rotate(-23 668 481)"/>
+    <circle cx="680" cy="477" r="12"/>
+    <!-- living -->
+    <rect x="805" y="477" width="250" height="86" rx="24" transform="rotate(13 930 520)"/>
+    <path d="M842 486 820 576M922 504 900 594M1002 523 980 613"/>
+    <rect x="840" y="640" width="148" height="64" rx="7" transform="rotate(-23 914 672)"/>
+    <rect x="1060" y="429" width="150" height="52" rx="6" transform="rotate(13 1135 455)"/>
+    <rect x="1088" y="392" width="104" height="52" rx="4" transform="rotate(13 1140 418)"/>
+    <!-- bedroom -->
+    <rect x="1114" y="575" width="218" height="118" rx="10" transform="rotate(-23 1223 634)"/>
+    <rect x="1136" y="584" width="58" height="44" rx="8" transform="rotate(-23 1165 606)"/>
+    <rect x="1288" y="500" width="90" height="136" rx="5" transform="rotate(-23 1333 568)"/>
+    <!-- garage -->
+    <rect x="328" y="647" width="138" height="82" rx="7" transform="rotate(19 397 688)"/>
+    <circle cx="502" cy="704" r="27"/>
+    <circle cx="588" cy="735" r="27"/>
+    <path d="M502 704 552 650 588 735 502 704 587 666"/>
+    <rect x="270" y="572" width="96" height="150" rx="6" transform="rotate(19 318 647)"/>
+    <!-- laundry / bathroom -->
+    <rect x="675" y="706" width="86" height="78" rx="6" transform="rotate(-23 718 745)"/>
+    <circle cx="722" cy="744" r="20"/>
+    <rect x="777" y="666" width="72" height="64" rx="6" transform="rotate(-23 813 698)"/>
+    <!-- dining / backyard -->
+    <rect x="1195" y="426" width="178" height="76" rx="8" transform="rotate(13 1284 464)"/>
+    <circle cx="1170" cy="425" r="18"/>
+    <circle cx="1382" cy="479" r="18"/>
+    <rect x="1310" y="720" width="150" height="72" rx="12" transform="rotate(-23 1385 756)"/>
+    <path d="M1264 782h120M1310 738l-64 108"/>
+  </g>
+  <g fill="#00ed00" fill-opacity="0.14" stroke="#00ed00" stroke-opacity="0.44" stroke-width="2">
+    <circle cx="429" cy="505" r="18"/>
+    <circle cx="930" cy="520" r="18"/>
+    <circle cx="1223" cy="634" r="18"/>
+    <circle cx="397" cy="688" r="18"/>
+    <circle cx="718" cy="745" r="18"/>
+    <circle cx="1284" cy="464" r="18"/>
+  </g>
+</svg>

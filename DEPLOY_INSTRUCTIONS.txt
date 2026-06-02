@@ -1,0 +1,18 @@
+UPLOAD THE CONTENTS OF THIS FOLDER TO THE ROOT OF YOUR GITHUB PAGES REPO.
+
+Required root items:
+- index.html
+- images/
+- README.md
+- .nojekyll
+
+Important:
+- Do not upload this folder as a nested folder.
+- The GitHub repo root must show index.html directly.
+- The images folder must sit beside index.html.
+- The kitchen image must be at images/junk-estimator/rooms/kitchen.png.
+- The temporary whole-house image must be at images/junk-estimator/whole-house-model.png.
+- GitHub Pages should deploy from the branch/folder where index.html is located.
+- If the live site still shows the old version, hard refresh or clear the browser cache.
+
+No npm install or build step is required.
